@@ -36,7 +36,7 @@ public static class TwoSumImplementation
     }
     public static int[] TwoSum(Dictionary<int, int> dictInt, int desiredNumber)
     {
-        foreach(var kvp in dictInt)
+        foreach (var kvp in dictInt)
         {
             int num = kvp.Value;
             int index = kvp.Key;
@@ -49,7 +49,7 @@ public static class TwoSumImplementation
             {
                 dictInt[num] = index;
             }
-        }        
+        }
         return new int[0];
     }
 }
